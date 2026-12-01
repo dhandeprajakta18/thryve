@@ -27,9 +27,9 @@
 
 .navbar-logo-image {
   display: block;
-  width: 85px !important;
+  width: 145px !important;
   height: auto !important;
-  max-height: 42px;
+  max-height: 60px;
   object-fit: contain;
 }
 

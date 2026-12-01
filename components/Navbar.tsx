@@ -35,7 +35,7 @@ export default function Navbar() {
         {/* LOGO */}
         <Link href="/" className="navbar-logo">
           <Image
-            src="/images/logo.png"
+            src="/images/newlogobig.png"
             alt="THRYVE by Sukanya"
             width={150}
             height={60}
