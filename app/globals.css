@@ -1,0 +1,45 @@
+:root {
+  --color-plum: #3a2332;
+  --color-plum-dark: #2e1b27;
+  --color-plum-light: #6b485e;
+
+  --color-ivory: #fbf3e5;
+  --color-cream: #f4e4c5;
+  --color-beige: #e6c27c;
+
+  --color-gold: #d7a43d;
+  --color-gold-dark: #a87c35;
+  --color-copper: #e4a078;
+
+  --color-text: #60412e;
+  --color-text-light: #8b7160;
+
+  --font-heading: var(--font-cormorant), serif;
+  --font-body: var(--font-dm-sans), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-ivory);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-plum);
+  color: var(--color-ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 4px;
+}

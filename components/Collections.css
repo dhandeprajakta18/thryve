@@ -1,0 +1,428 @@
+
+/* =========================================
+   THRYVE COLLECTIONS
+========================================= */
+
+.thryve-collections {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+
+  background: #f8f3ed;
+  padding: 110px 6%;
+}
+
+.collections-container {
+  position: relative;
+  width: 100%;
+  max-width: 1550px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.collections-header {
+  display: grid;
+  grid-template-columns: 1.2fr 0.7fr;
+  align-items: end;
+
+  gap: 80px;
+  margin-bottom: 65px;
+}
+
+.collections-heading-block {
+  position: relative;
+  z-index: 2;
+}
+
+/* HEADING */
+
+.collections-heading-block h2 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+
+  font-size: clamp(46px, 5.3vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+
+  color: #3a2332;
+
+  margin: 0;
+}
+
+/* INTRO */
+
+.collections-intro {
+  max-width: 480px;
+
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.9;
+
+  color: #78563f;
+
+  margin: 0 0 10px;
+}
+
+/* =========================================
+   COLLECTION GRID
+========================================= */
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+
+  gap: 12px;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* CARD */
+
+.collection-card {
+  display: block;
+  position: relative;
+
+  text-decoration: none;
+
+  width: 100%;
+  overflow: hidden;
+}
+
+.collection-card-image {
+  position: relative;
+
+  width: 100%;
+  height: 420px;
+
+  overflow: hidden;
+  background: #e6d5c2;
+}
+
+/* IMAGE */
+
+.collection-image {
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.collection-card:hover .collection-image {
+  transform: scale(1.06);
+}
+
+/* DARK GRADIENT */
+
+.collection-card-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(35, 19, 26, 0.65) 0%,
+    rgba(35, 19, 26, 0.1) 40%,
+    transparent 75%
+  );
+
+  transition: background 0.4s ease;
+}
+
+.collection-card:hover .collection-card-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(35, 19, 26, 0.78) 0%,
+    rgba(35, 19, 26, 0.15) 45%,
+    transparent 80%
+  );
+}
+
+/* CARD CONTENT */
+
+.collection-card-content {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: flex-end;
+
+  padding: 28px 22px;
+
+  z-index: 2;
+}
+
+.collection-card-bottom { width: 100%; }
+
+/* TITLE */
+
+.collection-card-bottom h3 {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 400;
+
+  color: #f8f3ed;
+
+  margin: 0 0 12px;
+}
+
+/* SMALL MUSTARD LINE */
+
+.collection-card-line {
+  display: block;
+
+  width: 42px;
+  height: 1px;
+
+  background: #e0ad4c;
+
+  transition: width 0.4s ease;
+}
+
+.collection-card:hover .collection-card-line {
+  width: 70px;
+}
+
+/* =========================================
+   VIEW ALL BUTTON
+========================================= */
+
+.collections-footer {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 60px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.collections-view-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 18px 42px;
+
+  border: 1px solid #d7a43d;
+
+  text-decoration: none;
+
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  color: #3a2332;
+
+  transition:
+    background 0.4s ease,
+    color 0.4s ease;
+}
+
+.collections-view-all:hover {
+  background: #3a2332;
+  color: #f8f3ed;
+}
+
+/* =========================================
+   LOTUS WATERMARK
+========================================= */
+
+.collections-watermark {
+  position: absolute;
+
+  right: -8%;
+  bottom: -15%;
+
+  width: 370px;
+  height: 370px;
+
+  opacity: 0.045;
+
+  pointer-events: none;
+  z-index: 1;
+}
+
+.collections-watermark img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+/* =========================================
+   LARGE SCREENS
+========================================= */
+
+@media (min-width: 1600px) {
+  .thryve-collections {
+    padding: 140px 8%;
+  }
+
+  .collection-card-image {
+    height: 480px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1200px) {
+  .thryve-collections {
+    padding: 90px 5%;
+  }
+
+  .collections-header {
+    gap: 45px;
+  }
+
+  .collections-heading-block h2 {
+    font-size: clamp(42px, 5vw, 65px);
+  }
+
+  .collections-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .collection-card-image {
+    height: 380px;
+  }
+
+  .collections-watermark {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+/* =========================================
+   MOBILE / SMALL TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .thryve-collections {
+    padding: 75px 6%;
+  }
+
+  .collections-header {
+    grid-template-columns: 1fr;
+    gap: 25px;
+
+    margin-bottom: 40px;
+  }
+
+  .collections-heading-block h2 {
+    font-size: clamp(42px, 9vw, 60px);
+    line-height: 1.12;
+    letter-spacing: -1px;
+  }
+
+  .collections-intro {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* Two cards per row */
+  .collections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .collection-card-image {
+    height: 350px;
+  }
+
+  .collection-card-content {
+    padding: 20px 16px;
+  }
+
+  .collection-card-bottom h3 {
+    font-size: 17px;
+  }
+
+  .collections-footer {
+    margin-top: 40px;
+  }
+
+  .collections-view-all {
+    padding: 16px 26px;
+    font-size: 10px;
+  }
+
+  .collections-watermark {
+    width: 230px;
+    height: 230px;
+
+    right: -15%;
+    bottom: -7%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .thryve-collections {
+    padding: 60px 22px;
+  }
+
+  .collections-header {
+    margin-bottom: 30px;
+  }
+
+  .collections-heading-block h2 {
+    font-size: 43px;
+  }
+
+  .collections-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .collection-card-image {
+    height: 260px;
+  }
+
+  .collection-card-content {
+    padding: 16px 12px;
+  }
+
+  .collection-card-bottom h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .collection-card-line {
+    width: 32px;
+  }
+
+  .collections-view-all {
+    width: 100%;
+    padding: 15px 16px;
+  }
+
+  .collections-watermark {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .collection-image,
+  .collection-card-line,
+  .collections-view-all,
+  .collection-card-overlay {
+    transition: none;
+  }
+}
