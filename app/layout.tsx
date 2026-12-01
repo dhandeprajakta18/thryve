@@ -15,7 +15,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "THRYVE by Sulanya | Art for Lived Spaces",
+  title: "THRYVE by Sukanya | Art for Lived Spaces",
   description:
     "Art, furniture, lighting, decor and wall murals crafted to bring character and harmony into your space.",
 };
