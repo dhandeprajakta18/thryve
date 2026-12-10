@@ -104,9 +104,7 @@ export default function Footer() {
             Made with intention.
           </p>
 
-          <Link href="/" className="footer-back-top">
-            Back to top
-          </Link>
+       
         </div>
 
       </div>
