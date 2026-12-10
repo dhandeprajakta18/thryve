@@ -1,0 +1,510 @@
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f8f3ed;
+  color: #43232f;
+}
+
+/* ---------------- HERO ---------------- */
+
+.about-hero {
+  min-height: 490px;
+  padding: 100px 9% 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  background: #f8f3ed;
+}
+
+.about-hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 6.5vw, 88px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  margin: 0;
+  color: #43232f;
+}
+
+.about-hero h1 em,
+.about-story h2 em,
+.about-philosophy h2 em,
+.about-create h2 em,
+.about-making h2 em,
+.about-closing h2 em {
+  font-style: italic;
+  color: #a27b65;
+  font-weight: 400;
+}
+
+.about-hero-content p {
+  max-width: 470px;
+  margin: 28px auto 0;
+  color: #75645e;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-hero-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  padding: 0 9%;
+  color: #9a8378;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* ---------------- STORY ---------------- */
+
+.about-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 9%;
+  padding: 100px 10%;
+  background: #eee5da;
+}
+
+.about-story-content {
+  max-width: 480px;
+}
+
+.about-story h2,
+.about-making h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.2vw, 58px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 0 0 28px;
+  color: #43232f;
+}
+
+.about-story-content p,
+.about-making-content p {
+  font-size: 13px;
+  line-height: 2;
+  color: #75645e;
+  margin: 0 0 17px;
+}
+
+.about-story-image,
+.about-making-image {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+}
+
+.about-story-image img,
+.about-making-image img {
+  object-fit: cover;
+}
+
+/* ---------------- PHILOSOPHY ---------------- */
+
+.about-philosophy {
+  min-height: 440px;
+  padding: 85px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  background-color: #f1e8dc;
+  background-image: url("/images/lotus-pattern-bg.jpg");
+  background-repeat: repeat;
+  background-size: 300px;
+}
+
+.about-philosophy-content {
+  max-width: 650px;
+  padding: 48px 55px;
+  background: rgba(248, 243, 237, 0.91);
+}
+
+.about-lotus {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.about-lotus img {
+  object-fit: contain;
+}
+
+.about-philosophy h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4.5vw, 57px);
+  line-height: 1.15;
+  font-weight: 400;
+  letter-spacing: -1px;
+  margin: 0 0 20px;
+  color: #43232f;
+}
+
+.about-philosophy-content p {
+  max-width: 470px;
+  margin: 0 auto;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* ---------------- CREATIVE WORLD ---------------- */
+
+.about-create {
+  background: #542f40;
+  color: #f8f3ed;
+  padding: 90px 9%;
+}
+
+.about-create-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  margin-bottom: 65px;
+}
+
+.about-create-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 4.5vw, 62px);
+  line-height: 1.12;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+  margin: 0;
+  color: #f8f3ed;
+}
+
+.about-create-heading h2 em {
+  color: #e0c59c;
+}
+
+.about-create-heading p {
+  max-width: 330px;
+  margin: 0 0 5px;
+  color: #d6c5c1;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.about-create-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(248, 243, 237, 0.25);
+}
+
+.about-create-card {
+  padding: 28px 22px 10px 0;
+  border-right: 1px solid rgba(248, 243, 237, 0.2);
+  min-height: 205px;
+}
+
+.about-create-card:not(:first-child) {
+  padding-left: 22px;
+}
+
+.about-create-card:last-child {
+  border-right: none;
+}
+
+.about-create-number {
+  display: block;
+  color: #d8b98c;
+  font-family: var(--font-heading);
+  font-size: 17px;
+  margin-bottom: 35px;
+}
+
+.about-create-card h3 {
+  color: #f8f3ed;
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 400;
+  margin: 0 0 13px;
+}
+
+.about-create-card p {
+  color: #d6c5c1;
+  font-size: 12px;
+  line-height: 1.8;
+  margin: 0;
+  max-width: 230px;
+}
+
+/* ---------------- MAKING ---------------- */
+
+.about-making {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 9%;
+  padding: 100px 10%;
+  background: #eee5da;
+}
+
+.about-making-image {
+  height: 460px;
+}
+
+.about-making-content {
+  max-width: 460px;
+}
+
+.about-making h2 {
+  margin-bottom: 25px;
+}
+
+/* ---------------- CLOSING ---------------- */
+
+.about-closing {
+  background: #f8f3ed;
+  text-align: center;
+  padding: 85px 7% 95px;
+}
+
+.about-closing h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5.5vw, 70px);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  color: #43232f;
+  margin: 0 0 20px;
+}
+
+.about-closing h2 em {
+  color: #a27b65;
+}
+
+.about-closing p {
+  max-width: 430px;
+  margin: 0 auto 30px;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.about-closing-link {
+  display: inline-block;
+  color: #542f40;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #b99b72;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.about-closing-link:hover {
+  color: #a27b65;
+  border-color: #a27b65;
+}
+
+/* ---------------- TABLET ---------------- */
+
+@media (max-width: 1024px) {
+  .about-story,
+  .about-making {
+    gap: 5%;
+    padding: 80px 7%;
+  }
+
+  .about-story-image,
+  .about-making-image {
+    height: 400px;
+  }
+
+  .about-create {
+    padding: 75px 7%;
+  }
+
+  .about-create-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-create-card {
+    border-bottom: 1px solid rgba(248, 243, 237, 0.2);
+    min-height: 190px;
+  }
+
+  .about-create-card:nth-child(2) {
+    border-right: none;
+  }
+
+  .about-create-card:nth-child(3),
+  .about-create-card:nth-child(4) {
+    border-bottom: none;
+  }
+
+  .about-create-card:nth-child(3) {
+    padding-left: 0;
+  }
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 410px;
+    padding: 100px 7% 70px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(42px, 11vw, 60px);
+    letter-spacing: -1.5px;
+  }
+
+  .about-hero-content p {
+    font-size: 12px;
+    max-width: 330px;
+  }
+
+  .about-hero-bottom {
+    padding: 0 7%;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .about-story,
+  .about-making {
+    grid-template-columns: 1fr;
+    padding: 65px 7%;
+    gap: 35px;
+  }
+
+  .about-story-content,
+  .about-making-content {
+    max-width: 100%;
+  }
+
+  .about-story h2,
+  .about-making h2 {
+    font-size: 43px;
+    margin-bottom: 20px;
+  }
+
+  .about-story-content p,
+  .about-making-content p {
+    font-size: 12px;
+  }
+
+  .about-story-image,
+  .about-making-image {
+    height: 360px;
+  }
+
+  .about-philosophy {
+    min-height: 390px;
+    padding: 55px 6%;
+    background-size: 230px;
+  }
+
+  .about-philosophy-content {
+    padding: 38px 25px;
+  }
+
+  .about-philosophy h2 {
+    font-size: 42px;
+  }
+
+  .about-philosophy-content p {
+    font-size: 12px;
+  }
+
+  .about-create {
+    padding: 65px 7%;
+  }
+
+  .about-create-heading {
+    display: block;
+    margin-bottom: 40px;
+  }
+
+  .about-create-heading h2 {
+    font-size: 43px;
+  }
+
+  .about-create-heading p {
+    margin-top: 20px;
+    font-size: 12px;
+  }
+
+  .about-create-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-create-card,
+  .about-create-card:not(:first-child),
+  .about-create-card:nth-child(3) {
+    padding: 23px 0;
+    border-right: none;
+    border-bottom: 1px solid rgba(248, 243, 237, 0.2);
+    min-height: auto;
+  }
+
+  .about-create-card:last-child {
+    border-bottom: none;
+  }
+
+  .about-create-number {
+    margin-bottom: 18px;
+  }
+
+  .about-create-card h3 {
+    font-size: 22px;
+  }
+
+  .about-create-card p {
+    max-width: 320px;
+  }
+
+  .about-closing {
+    padding: 70px 7% 80px;
+  }
+
+  .about-closing h2 {
+    font-size: 46px;
+  }
+
+  .about-closing p {
+    font-size: 12px;
+  }
+}
+
+/* ---------------- SMALL MOBILE ---------------- */
+
+@media (max-width: 380px) {
+  .about-hero h1 {
+    font-size: 39px;
+  }
+
+  .about-story h2,
+  .about-making h2,
+  .about-create-heading h2,
+  .about-philosophy h2 {
+    font-size: 36px;
+  }
+
+  .about-closing h2 {
+    font-size: 39px;
+  }
+
+  .about-story-image,
+  .about-making-image {
+    height: 300px;
+  }
+}

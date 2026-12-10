@@ -1,0 +1,603 @@
+
+/* =================================
+   THRYVE — PORTFOLIO
+================================= */
+
+.portfolio-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f8f3ed;
+  color: #43232f;
+}
+
+.portfolio-page a {
+  text-decoration: none;
+}
+
+/* =================================
+   HERO
+================================= */
+
+.portfolio-hero {
+  min-height: 610px;
+  padding: 90px 9%;
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  gap: 8%;
+  position: relative;
+  background: #f8f3ed;
+  text-align: left;
+}
+
+.portfolio-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.portfolio-eyebrow {
+  display: none;
+}
+
+.portfolio-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(65px, 7.5vw, 100px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -3px;
+  color: #43232f;
+  margin: 0;
+}
+
+.portfolio-hero h1 em,
+.portfolio-intro h2 em,
+.portfolio-gallery-heading h2 em,
+.portfolio-closing h2 em {
+  color: #a27b65;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.portfolio-hero-content p {
+  max-width: 410px;
+  margin: 28px 0 0;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.portfolio-hero-bottom {
+  display: none;
+}
+
+/* Hero visual watermark */
+
+.portfolio-hero::before {
+  content: "";
+  position: absolute;
+  width: 370px;
+  height: 370px;
+  left: -120px;
+  top: 20px;
+  background: url("/images/lotus-symbol.png") center / contain no-repeat;
+  opacity: 0.045;
+  pointer-events: none;
+}
+
+.portfolio-hero::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  right: 42%;
+  bottom: 30px;
+  background: url("/images/lotus-mark.png") center / contain no-repeat;
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+/* =================================
+   INTRO
+================================= */
+
+.portfolio-intro {
+  position: relative;
+  overflow: hidden;
+  background: #eee5da;
+  padding: 95px 8%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portfolio-intro > img {
+  object-fit: contain;
+  margin-bottom: 23px;
+  opacity: 0.8;
+}
+
+.portfolio-intro h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(44px, 5vw, 65px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  color: #43232f;
+  margin: 0;
+}
+
+.portfolio-intro p {
+  max-width: 480px;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 2;
+  margin: 23px auto 0;
+}
+
+.portfolio-intro::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  right: -95px;
+  bottom: -100px;
+  background: url("/images/lotus-mark.png") center / contain no-repeat;
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+/* =================================
+   GALLERY
+================================= */
+
+.portfolio-gallery {
+  padding: 110px 9% 130px;
+  background: #f8f3ed;
+}
+
+.portfolio-gallery-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 45px;
+  margin-bottom: 55px;
+}
+
+.portfolio-gallery-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 5.5vw, 72px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -2px;
+  color: #43232f;
+  margin: 0;
+}
+
+.portfolio-gallery-heading > p {
+  max-width: 310px;
+  color: #75645e;
+  font-size: 12px;
+  line-height: 2;
+  margin: 0 0 5px;
+}
+
+/* =================================
+   FILTERS
+================================= */
+
+.portfolio-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+  padding: 0 0 25px;
+  border-bottom: 1px solid #dfd2c6;
+  margin-bottom: 55px;
+}
+
+.portfolio-filter {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 5px 0;
+  color: #938178;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.portfolio-filter::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 1px;
+  background: #a98758;
+  transition: width 0.3s ease;
+}
+
+.portfolio-filter:hover,
+.portfolio-filter.active {
+  color: #542f40;
+}
+
+.portfolio-filter.active::after {
+  width: 100%;
+}
+
+/* =================================
+   GALLERY GRID
+================================= */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 75px;
+  align-items: start;
+}
+
+.portfolio-card {
+  min-width: 0;
+  grid-column: span 6;
+}
+
+.portfolio-card:nth-child(even) {
+  margin-top: 90px;
+}
+
+/* Hide decorative numbering */
+
+.portfolio-card-number {
+  display: none;
+}
+
+/* Image */
+
+.portfolio-card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1.12;
+  overflow: hidden;
+  background: #eee5da;
+}
+
+.portfolio-card-image img {
+  object-fit: cover;
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.portfolio-card:hover .portfolio-card-image img {
+  transform: scale(1.045);
+}
+
+/* Artwork caption */
+
+.portfolio-card-info {
+  padding: 18px 0 0;
+  border-bottom: 1px solid #dfd2c6;
+  padding-bottom: 19px;
+}
+
+.portfolio-card-category {
+  display: none;
+}
+
+.portfolio-card-info h3 {
+  color: #43232f;
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Editorial image variations */
+
+.portfolio-card:nth-child(4n + 1) {
+  grid-column: 1 / span 7;
+}
+
+.portfolio-card:nth-child(4n + 1) .portfolio-card-image {
+  aspect-ratio: 1 / 1.05;
+}
+
+.portfolio-card:nth-child(4n + 2) {
+  grid-column: 9 / span 4;
+  margin-top: 150px;
+}
+
+.portfolio-card:nth-child(4n + 2) .portfolio-card-image {
+  aspect-ratio: 0.78 / 1;
+}
+
+.portfolio-card:nth-child(4n + 3) {
+  grid-column: 2 / span 5;
+  margin-top: 15px;
+}
+
+.portfolio-card:nth-child(4n + 3) .portfolio-card-image {
+  aspect-ratio: 0.9 / 1;
+}
+
+.portfolio-card:nth-child(4n + 4) {
+  grid-column: 8 / span 5;
+  margin-top: 120px;
+}
+
+.portfolio-card:nth-child(4n + 4) .portfolio-card-image {
+  aspect-ratio: 1 / 1.1;
+}
+
+/* Empty state */
+
+.portfolio-empty {
+  grid-column: 1 / -1;
+  padding: 75px 0;
+  text-align: center;
+  color: #75645e;
+  font-size: 13px;
+}
+
+/* =================================
+   CLOSING
+================================= */
+
+.portfolio-closing {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 8%;
+  text-align: center;
+  background: #eee5da;
+}
+
+.portfolio-closing::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: -100px;
+  bottom: -130px;
+  background: url("/images/lotus-symbol.png") center / contain no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.portfolio-closing h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 5.5vw, 72px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  color: #43232f;
+  margin: 0;
+}
+
+.portfolio-closing p {
+  max-width: 420px;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 2;
+  margin: 24px auto 30px;
+}
+
+.portfolio-closing-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #542f40;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: color 0.3s ease;
+}
+
+.portfolio-closing-link::after {
+  content: "";
+  width: 75px;
+  height: 1px;
+  background: #a98758;
+  transition: width 0.4s ease;
+}
+
+.portfolio-closing-link:hover {
+  color: #a27b65;
+}
+
+.portfolio-closing-link:hover::after {
+  width: 120px;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1024px) {
+  .portfolio-hero {
+    min-height: 540px;
+    padding: 75px 7%;
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-hero::after {
+    display: none;
+  }
+
+  .portfolio-gallery {
+    padding: 90px 7%;
+  }
+
+  .portfolio-grid {
+    column-gap: 20px;
+    row-gap: 55px;
+  }
+
+  .portfolio-card:nth-child(4n + 1) {
+    grid-column: 1 / span 7;
+  }
+
+  .portfolio-card:nth-child(4n + 2) {
+    grid-column: 9 / span 4;
+    margin-top: 100px;
+  }
+
+  .portfolio-card:nth-child(4n + 3) {
+    grid-column: 1 / span 5;
+  }
+
+  .portfolio-card:nth-child(4n + 4) {
+    grid-column: 8 / span 5;
+    margin-top: 90px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+  .portfolio-hero {
+    min-height: 430px;
+    padding: 75px 7% 65px;
+  }
+
+  .portfolio-hero h1 {
+    font-size: clamp(53px, 12vw, 70px);
+    letter-spacing: -2px;
+  }
+
+  .portfolio-hero-content p {
+    font-size: 12px;
+    margin-top: 22px;
+  }
+
+  .portfolio-hero::before {
+    width: 240px;
+    height: 240px;
+    left: -100px;
+    top: 0;
+  }
+
+  .portfolio-intro {
+    padding: 70px 7%;
+  }
+
+  .portfolio-intro h2 {
+    font-size: 44px;
+  }
+
+  .portfolio-intro p {
+    font-size: 12px;
+  }
+
+  .portfolio-gallery {
+    padding: 80px 7%;
+  }
+
+  .portfolio-gallery-heading {
+    display: block;
+    margin-bottom: 35px;
+  }
+
+  .portfolio-gallery-heading h2 {
+    font-size: 53px;
+  }
+
+  .portfolio-gallery-heading > p {
+    margin-top: 18px;
+  }
+
+  /* Scrollable filter row */
+
+  .portfolio-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 25px;
+    padding: 0 0 18px;
+    margin-bottom: 35px;
+    scrollbar-width: none;
+  }
+
+  .portfolio-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .portfolio-filter {
+    flex-shrink: 0;
+    font-size: 10px;
+  }
+
+  /* Mobile gallery */
+
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .portfolio-card,
+  .portfolio-card:nth-child(4n + 1),
+  .portfolio-card:nth-child(4n + 2),
+  .portfolio-card:nth-child(4n + 3),
+  .portfolio-card:nth-child(4n + 4) {
+    grid-column: auto;
+    margin-top: 0;
+  }
+
+  .portfolio-card-image,
+  .portfolio-card:nth-child(4n + 1) .portfolio-card-image,
+  .portfolio-card:nth-child(4n + 2) .portfolio-card-image,
+  .portfolio-card:nth-child(4n + 3) .portfolio-card-image,
+  .portfolio-card:nth-child(4n + 4) .portfolio-card-image {
+    aspect-ratio: 1 / 1.05;
+  }
+
+  .portfolio-card-info {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  .portfolio-card-info h3 {
+    font-size: 25px;
+  }
+
+  .portfolio-closing {
+    padding: 85px 7%;
+  }
+
+  .portfolio-closing h2 {
+    font-size: 50px;
+  }
+
+  .portfolio-closing p {
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+  .portfolio-hero h1 {
+    font-size: 47px;
+  }
+
+  .portfolio-intro h2,
+  .portfolio-gallery-heading h2 {
+    font-size: 39px;
+  }
+
+  .portfolio-card-info h3 {
+    font-size: 23px;
+  }
+
+  .portfolio-closing h2 {
+    font-size: 43px;
+  }
+}

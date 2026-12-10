@@ -15,7 +15,7 @@ const navLinks = [
   { name: "Portfolio", href: "/portfolio" },
   { name: "Journal", href: "/journal" },
   { name: "Contact", href: "/contact" },
-];
+];  
 
 export default function Navbar() {
   const pathname = usePathname();

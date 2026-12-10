@@ -1,0 +1,709 @@
+
+/* =================================
+   COLLECTIONS — THRYVE
+================================= */
+
+.collections-page {
+  width: 100%;
+  overflow: hidden;
+  background: #f8f3ed;
+  color: #43232f;
+}
+
+.collections-page a {
+  text-decoration: none;
+}
+
+/* =================================
+   HERO
+================================= */
+
+.collections-hero {
+  position: relative;
+  min-height: 690px;
+  padding: 85px 9% 90px;
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 7%;
+  background: #f8f3ed;
+}
+
+.collections-hero-copy {
+  position: relative;
+  z-index: 2;
+  padding: 35px 0;
+}
+
+.collections-hero-copy h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(58px, 7vw, 94px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -3px;
+  margin: 0;
+  color: #43232f;
+}
+
+.collections-hero-copy h1 em {
+  color: #a27b65;
+  font-weight: 400;
+}
+
+.collections-hero-copy p {
+  max-width: 400px;
+  margin: 30px 0 35px;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.collections-scroll-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+  color: #542f40;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.scroll-line {
+  display: block;
+  width: 75px;
+  height: 1px;
+  background: #a98758;
+  transition: width 0.4s ease;
+}
+
+.collections-scroll-link:hover .scroll-line {
+  width: 120px;
+}
+
+.collections-hero-image {
+  position: relative;
+  width: 100%;
+  height: 490px;
+  overflow: hidden;
+  background: #eee5da;
+}
+
+.collections-hero-image img {
+  object-fit: cover;
+}
+
+.hero-image-caption {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 16px;
+  color: #fffaf4;
+  background: rgba(67, 35, 47, 0.55);
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+.collections-hero-watermark {
+  position: absolute;
+  width: 390px;
+  height: 390px;
+  left: -150px;
+  top: 30px;
+  background: url("/images/lotus-mark.png") center / contain no-repeat;
+  opacity: 0.045;
+  pointer-events: none;
+}
+
+.collections-hero-decoration {
+  position: absolute;
+  right: 44%;
+  bottom: 55px;
+  width: 95px;
+  height: 95px;
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+.collections-hero-decoration img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* =================================
+   INTRODUCTION
+================================= */
+
+.collections-intro {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 8%;
+  background: #eee5da;
+  text-align: center;
+}
+
+.collections-intro-pattern {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  right: -80px;
+  bottom: -110px;
+  background: url("/images/lotus-symbol.png") center / contain no-repeat;
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+.collections-intro-content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.collections-intro-content > img {
+  object-fit: contain;
+  margin-bottom: 22px;
+  opacity: 0.8;
+}
+
+.collections-intro h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  margin: 0;
+  color: #43232f;
+}
+
+.collections-intro h2 em {
+  color: #a27b65;
+  font-weight: 400;
+}
+
+.collections-intro p {
+  max-width: 440px;
+  margin: 24px auto 0;
+  color: #75645e;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* =================================
+   COLLECTION INTRO HEADING
+================================= */
+
+.collections-list {
+  padding: 120px 9% 130px;
+  background: #f8f3ed;
+}
+
+.collections-list-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+  margin-bottom: 100px;
+}
+
+.collections-list-title h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 5.8vw, 76px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 0;
+  color: #43232f;
+}
+
+.collections-list-title h2 em {
+  color: #a27b65;
+  font-weight: 400;
+}
+
+.collections-list-title p {
+  max-width: 300px;
+  margin: 0 0 8px;
+  color: #75645e;
+  font-size: 12px;
+  line-height: 2;
+}
+
+/* =================================
+   COLLECTION FEATURES
+================================= */
+
+.collections-items {
+  display: flex;
+  flex-direction: column;
+  gap: 125px;
+}
+
+.collection-feature {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 9%;
+}
+
+.collection-feature-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 540px;
+  overflow: hidden;
+  background: #eee5da;
+}
+
+.collection-feature-image img {
+  object-fit: cover;
+  transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.collection-feature-image:hover img {
+  transform: scale(1.045);
+}
+
+.collection-feature-content {
+  position: relative;
+  max-width: 390px;
+  padding: 25px 0;
+}
+
+.collection-flower {
+  display: block;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 28px;
+  opacity: 0.75;
+}
+
+.collection-flower img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.collection-feature-content h3 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 4vw, 54px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  margin: 0 0 20px;
+  color: #43232f;
+}
+
+.collection-feature-content p {
+  max-width: 340px;
+  color: #75645e;
+  font-size: 12px;
+  line-height: 2;
+  margin: 0;
+}
+
+.collection-feature-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 30px;
+  color: #542f40;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.collection-link-line {
+  width: 65px;
+  height: 1px;
+  background: #a98758;
+  transition: width 0.4s ease;
+}
+
+.collection-feature-link:hover .collection-link-line {
+  width: 110px;
+}
+
+/* ALTERNATING LAYOUT */
+
+.collection-furniture,
+.collection-murals {
+  grid-template-columns: 0.8fr 1.2fr;
+}
+
+.collection-furniture .collection-feature-image,
+.collection-murals .collection-feature-image {
+  order: 2;
+}
+
+.collection-furniture .collection-feature-content,
+.collection-murals .collection-feature-content {
+  order: 1;
+  justify-self: end;
+}
+
+/* DIFFERENT IMAGE PROPORTIONS */
+
+.collection-art .collection-feature-image {
+  height: 570px;
+}
+
+.collection-furniture .collection-feature-image {
+  height: 500px;
+}
+
+.collection-lighting .collection-feature-image {
+  height: 550px;
+  width: 90%;
+}
+
+.collection-murals .collection-feature-image {
+  height: 510px;
+}
+
+.collection-decor {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+  gap: 35px;
+  padding-top: 15px;
+}
+
+.collection-decor .collection-feature-image {
+  width: 72%;
+  height: 540px;
+}
+
+.collection-decor .collection-feature-content {
+  max-width: 570px;
+  padding: 0;
+}
+
+.collection-decor .collection-flower {
+  margin: 0 auto 20px;
+}
+
+.collection-decor .collection-feature-content p {
+  max-width: 470px;
+  margin: 0 auto;
+}
+
+.collection-decor .collection-feature-link {
+  align-items: center;
+}
+
+/* =================================
+   BESPOKE SECTION
+================================= */
+
+.collections-bespoke {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 8%;
+  background: #eee5da;
+  text-align: center;
+}
+
+.collections-bespoke-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.collections-bespoke-content > img {
+  object-fit: contain;
+  margin-bottom: 25px;
+  opacity: 0.75;
+}
+
+.collections-bespoke h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 5.5vw, 72px);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -2px;
+  margin: 0;
+  color: #43232f;
+}
+
+.collections-bespoke h2 em {
+  color: #a27b65;
+  font-weight: 400;
+}
+
+.collections-bespoke p {
+  max-width: 420px;
+  margin: 25px auto 30px;
+  color: #75645e;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.collections-bespoke-link {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #542f40;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+}
+
+.collections-bespoke-link span {
+  width: 75px;
+  height: 1px;
+  background: #a98758;
+  transition: width 0.4s ease;
+}
+
+.collections-bespoke-link:hover span {
+  width: 125px;
+}
+
+.collections-bespoke-watermark {
+  position: absolute;
+  width: 370px;
+  height: 370px;
+  left: -120px;
+  bottom: -170px;
+  background: url("/images/lotus-mark.png") center / contain no-repeat;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1024px) {
+  .collections-hero {
+    min-height: 570px;
+    padding: 70px 7%;
+    gap: 5%;
+  }
+
+  .collections-hero-image {
+    height: 410px;
+  }
+
+  .collections-list {
+    padding: 90px 7%;
+  }
+
+  .collections-items {
+    gap: 90px;
+  }
+
+  .collection-feature {
+    gap: 6%;
+  }
+
+  .collection-feature-image {
+    height: 440px;
+  }
+
+  .collection-art .collection-feature-image {
+    height: 470px;
+  }
+
+  .collection-furniture .collection-feature-image,
+  .collection-murals .collection-feature-image {
+    height: 420px;
+  }
+
+  .collection-lighting .collection-feature-image {
+    height: 450px;
+  }
+
+  .collection-decor .collection-feature-image {
+    height: 450px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+  .collections-hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 75px 7% 65px;
+  }
+
+  .collections-hero-copy {
+    padding: 10px 0;
+  }
+
+  .collections-hero-copy h1 {
+    font-size: clamp(53px, 12vw, 72px);
+    letter-spacing: -2px;
+  }
+
+  .collections-hero-copy p {
+    margin: 22px 0 25px;
+    font-size: 12px;
+  }
+
+  .collections-hero-image {
+    height: 390px;
+  }
+
+  .collections-hero-decoration {
+    display: none;
+  }
+
+  .collections-hero-watermark {
+    width: 250px;
+    height: 250px;
+    left: -100px;
+    top: 0;
+  }
+
+  .collections-intro {
+    padding: 75px 7%;
+  }
+
+  .collections-intro h2 {
+    font-size: 45px;
+  }
+
+  .collections-intro p {
+    font-size: 12px;
+  }
+
+  .collections-list {
+    padding: 80px 7% 90px;
+  }
+
+  .collections-list-title {
+    display: block;
+    margin-bottom: 55px;
+  }
+
+  .collections-list-title h2 {
+    font-size: 54px;
+  }
+
+  .collections-list-title p {
+    margin-top: 20px;
+    max-width: 340px;
+  }
+
+  .collections-items {
+    gap: 65px;
+  }
+
+  .collection-feature,
+  .collection-furniture,
+  .collection-murals {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .collection-feature-image,
+  .collection-art .collection-feature-image,
+  .collection-furniture .collection-feature-image,
+  .collection-lighting .collection-feature-image,
+  .collection-murals .collection-feature-image,
+  .collection-decor .collection-feature-image {
+    order: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 4.5;
+  }
+
+  .collection-feature-content,
+  .collection-furniture .collection-feature-content,
+  .collection-murals .collection-feature-content {
+    order: 1;
+    justify-self: auto;
+    max-width: 100%;
+    padding: 5px 0 0;
+  }
+
+  .collection-flower {
+    width: 27px;
+    height: 27px;
+    margin-bottom: 17px;
+  }
+
+  .collection-feature-content h3 {
+    font-size: 42px;
+    margin-bottom: 13px;
+  }
+
+  .collection-feature-content p {
+    max-width: 100%;
+    font-size: 12px;
+  }
+
+  .collection-feature-link {
+    margin-top: 22px;
+  }
+
+  .collection-decor {
+    text-align: left;
+    gap: 24px;
+  }
+
+  .collection-decor .collection-flower {
+    margin: 0 0 17px;
+  }
+
+  .collection-decor .collection-feature-content p {
+    margin: 0;
+  }
+
+  .collection-decor .collection-feature-link {
+    align-items: flex-start;
+  }
+
+  .collections-bespoke {
+    padding: 80px 7%;
+  }
+
+  .collections-bespoke h2 {
+    font-size: 52px;
+  }
+
+  .collections-bespoke p {
+    font-size: 12px;
+  }
+
+  .collections-bespoke-watermark {
+    width: 230px;
+    height: 230px;
+    left: -100px;
+    bottom: -100px;
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+  .collections-hero-copy h1 {
+    font-size: 48px;
+  }
+
+  .collections-hero-image {
+    height: 320px;
+  }
+
+  .collections-list-title h2 {
+    font-size: 46px;
+  }
+
+  .collection-feature-content h3 {
+    font-size: 36px;
+  }
+
+  .collections-bespoke h2 {
+    font-size: 44px;
+  }
+}
